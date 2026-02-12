@@ -1,0 +1,247 @@
+/*  NAVBAR  */
+
+#main-navbar {
+  background-color: #b47272 !important; /* Warna hitam soft yang elegan */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+#main-navbar .nav-link{
+  border-bottom: 3px solid transparent;
+  color: #e2e1e1;
+  transition: all 0.3s ease;
+}
+#main-navbar .nav-link:hover, #main-navbar a.active {
+  border-bottom: 3px solid #c5a059; /* Warna emas (Gold) */
+  color: #c5a059;
+}
+
+.main-logo {
+  height: 100px;
+  margin-bottom: -70px;  /* Supaya logo offset ke bawah */
+}
+.small-logo {
+  height: 2cqmax;   /* Untuk logo kecil di footer */
+}
+
+
+
+/*  MAIN SLIDER - Halaman Home  */
+
+#main-navbar{
+  z-index: 100;  /* Agar logo tidak tertutup slider */
+}
+
+#main-slide .carousel-item{
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 90vh;
+  background-attachment: fixed;
+}
+
+.bg-info{   /* Agar warna background bg-info sedikit lebih gelap */
+  background-color: #17a2b8 !important;  
+}  
+
+.bg-pink {
+  background-color: #d63384 !important;
+}
+
+.bg-pink {
+  background-color: #d63384 !important;
+}
+
+#main-slide h1 {
+  margin-top: 50vh;   /* Posisikan teks di tengah slider */
+}
+
+#slide1{
+  background-image: url('../img/foto.jpg');
+}
+
+#slide2{
+  background-image: url('../img/a1.jpg');
+}
+
+#slide3{
+  background-image: url('../img/a2.jpg');
+}
+
+#slide4{
+  background-image: url('../img/a3.jpg');
+}
+
+
+
+/*  SHOW OFF - Halaman Home  */
+
+.btn-outline-info {
+  color: #17a2b8;
+  border-color: #17a2b8;
+}
+
+.btn-outline-info:hover {
+  background-color: #17a2b8;
+  border-color: #17a2b8;
+  color: white;
+}
+
+
+
+/*  EXPLORE - Halaman Home  */
+
+#explore {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-image: url('../img/ads.jpg');
+}
+#explore .dark-overlay  {
+  background-color: rgba(138, 93, 93, 0.2);
+  width: 100%;
+}
+
+
+/*  MEMBERSHIP - Halaman Home  */
+
+.btn-info {
+  color: white;
+  background-color: #17a2b8;
+  border-color: #17a2b8;
+}
+
+.btn-info:hover {
+  color: white;
+  background-color: #138496;
+  border-color: #117a8b;
+}
+
+
+/*  MEMBER SHOWCASE - Halaman Home  */
+
+#member-showcase img {
+  width: 100px;
+}
+
+#member-showcase img:hover {
+  filter: brightness(120%);
+}
+
+
+/*  MEMBER LIST - Halaman Home  */
+
+#member-list .card-body img {
+  width: 125px;
+  margin-top: -80px;
+}
+
+/* HEADER IMAGE - Untuk selain halaman Home  */
+
+.header-image {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  height: 300px;
+}
+
+.header-overlay {
+  background-color: rgba(0,0,0,0.2);
+  width: 100%;
+  height: 300px;
+}
+
+.header-image h1{
+  margin-top:120px;
+}
+
+/* HEADER IMAGE - Gambar untuk setiap halaman  */
+
+#blog-header{
+  background-image: url('../img/b10.jpg');
+  background-position-y: center;
+}
+
+#article-header{
+  background-image: url('../img/a3.jpg');
+  background-position-y: center;
+}
+
+#gallery-header{
+  background-image: url('../img/a9.jpg');
+  background-position-y: center;
+}
+
+#login-header{
+  background-image: url('../img/a9.jpg');
+  background-position-y: center;
+}
+
+#about-header{
+  background-image: url('../img/image1.jpg');
+  background-position-y: center;
+}
+
+#contact-header{
+  background-image: url('../img/image2.jpg');
+  background-position-y: center;
+}
+
+/* BREADCRUMB  */
+
+.text-info {
+  color: #17a2b8 !important;
+}
+
+.text-info:hover, a.text-info:focus {
+  color: #117a8b !important;
+}
+
+
+
+/* BLOG LIST - mengatur efek underscore di link */
+
+#blog a {
+  text-decoration: none;
+}
+
+#blog a:hover {
+  text-decoration: underline;
+}
+
+
+/* ARTICLE LIST - mengatur efek underscore di link */
+
+#article a {
+  text-decoration: none;
+}
+
+#article a:hover {
+  text-decoration: underline;
+}
+
+
+
+/* GALLERY IMAGE - untuk efek hover  */
+
+#gallery-content a {
+  display: block;
+  overflow: hidden;
+  border-radius: 0.25rem;
+}
+
+#gallery-content img {
+  transition: transform 0.5s ease;
+}
+
+#gallery-content img:hover {
+  transform: scale(1.1);
+}
+
+
+/*-- Nonaktifkan XXL Breakpoint (opsional) --*/
+
+@media (min-width: 1200px) {
+  .container {
+      max-width: 1140px;
+  }
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RasaKita - Login</title>
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+     <nav id="main-navbar" class="navbar navbar-expand-md navbar-dark bg-dark py-0">
+        <div class="container">
+
+            <a href="index.html" class="navbar-brand">
+                <span class="d-none">RasaKita</span>
+                <img src="img/logoo.png" alt="logo" class="main-logo d-none d-md-inline">
+                <img src="img/logoo.png" alt="logo" class="small-logo d-inline d-md-none">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link p-4">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link p-4">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="article.html" class="nav-link p-4">Article</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link p-4">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link p-4 active">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+     </nav>
+
+       <!-- HEADER -->
+      <header id="login-header" class="header-image text-white">
+        <div class="header-overlay">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <h1 class="display-1 bg-pink px-4 pb-2 d-inline-block">Login Akun</h1>
+                        <p class="bg-dark px-2 pb-1 d-inline-block">Masuk untuk mendapatkan akses penuh ke fitur kami.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </header>
+
+      <!-- LOGIN CONTENT & BREADCRUMB -->
+     <section id="login-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <!-- BREADCRUMB -->
+                    <nav>
+                        <ol class="breadcrumb bg-white ms-0 mt-4 mb-4">
+                            <li class="breadcrumb-item">
+                                <a href="index.html" class="text-info text-decoration-none">Home</a>
+                            </li>
+                            <li class="breadcrumb-item active">Login</li>
+                        </ol>
+                    </nav>
+                    <hr>
+                </div>
+            </div>
+        </div>
+     </section>
+        <!-- LOGIN FORM -->
+         <section class="my-5">
+            <h3 class="text-center mb-4">Account Login</h3>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <form>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" id="username" placeholder="Alamat Email">
+                            </div>
+                            <div class="mb-3">
+                                <input type="password" class="form-control" id="password" placeholder="Password">
+                            </div>
+                            <button type="submit" class="btn btn-danger w-100">Login</button>
+                        </form>
+                    </div>
+                </div>
+    </section>
+
+     <!-- footer -->
+             <footer id="main-footer" class="text-white bg-dark py-5">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="text-md-start col-md-3 me-auto">
+                <img src="img/logoo.png" alt="RasaKita Logo" class="small-logo">
+                <p class="mt-2">Website kuliner terbaik untuk menemukan resep dan rekomendasi makanan lezat setiap hari.</p>
+                <small>&copy; RasaKita 2026</small>
+            </div>
+
+                        <div class="text-md-center col-md-3 mt-4 mt-md-0">
+                <h5>Kategori Populer</h5>
+                            <ul class="list-unstyled">
+                    <li><a href="blog.html" class="text-white text-decoration-none">Resep Utama</a></li>
+                    <li><a href="blog.html" class="text-white text-decoration-none">Jajanan Pasar</a></li>
+                    <li><a href="blog.html" class="text-white text-decoration-none">Minuman Segar</a></li>
+                    <li><a href="blog.html" class="text-white text-decoration-none">Tips Dapur</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="text-md-center col-md-3 mt-4 mt-md-0">
+                <h5>Tentang Kami</h5>
+                            <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-white text-decoration-none">Tim Kami</a></li>
+                    <li><a href="about.html" class="text-white text-decoration-none">Tentang RasaKita</a></li>
+                    <li><a href="contact.html" class="text-white text-decoration-none">Kontak</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="text-md-start col-md-3 mt-4 mt-md-0">
+                            <h5>Hubungi Kami</h5>
+                <div><i class="bi-envelope fs-5 me-3"></i>kontak@rasakita.com</div>
+                <div><i class="bi-phone fs-5 me-3"></i>+62 812 3456 7890</div>
+                <div><i class="bi-geo-alt fs-5 me-3"></i>Jl. Kuliner No. 1, Jakarta</div>
+
+                            <div class="pt-3">
+                                <a href="#" class="text-white text-decoration-none me-2"><i class="bi-facebook fs-5"></i></a>
+                                <a href="#" class="text-white text-decoration-none me-2"><i class="bi-twitter fs-5"></i></a>
+                                <a href="#" class="text-white text-decoration-none me-2"><i class="bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-white text-decoration-none me-2"><i class="bi-youtube fs-5"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </footer>
